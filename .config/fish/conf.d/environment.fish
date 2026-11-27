@@ -31,8 +31,6 @@ if status is-login
   # Vault CLI
   set -gx VAULT_ADDR https://vault.westelh.dev
 
-  set -gx KUBECONFIG ~/.kube/merged.config
-
   # OCI CLI
   set -gx OCI_CLI_PROFILE DEFAULT
   set -gx OCI_CLI_AUTH security_token
