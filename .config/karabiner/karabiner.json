@@ -116,7 +116,13 @@
                         "is_keyboard": true,
                         "product_id": 33,
                         "vendor_id": 1278
-                    }
+                    },
+                    "simple_modifications": [
+                        {
+                            "from": { "key_code": "right_option" },
+                            "to": [{ "key_code": "fn" }]
+                        }
+                    ]
                 }
             ],
             "name": "Default profile",
