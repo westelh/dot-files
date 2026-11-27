@@ -27,6 +27,7 @@ return {
     -- Hint of nested key mapping
     wk.add({
       { "<leader>q", group = "Global Obsidian Commands" },
+      { "<leader>g", group = "Git diffview", mode = { "n", "v" } },
       { "<leader>h", group = "Git hunk operations" },
       { "<leader>l", group = "Lazy git" },
       { "<leader>s", group = "Snippets" },
